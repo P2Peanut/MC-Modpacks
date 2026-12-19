@@ -23,7 +23,7 @@
 
 <p align="center"><img src="https://files.catbox.moe/x2hml5.png"></p>
 
-<p align="center"> <a href="https://drive.google.com/file/d/1gkFssUVOVHPdlNV5RU-bbeTd9I7r4zJ-/view?usp=sharing">
+<p align="center"> <a href="https://drive.google.com/file/d/1glbgvQXfE53Q2TQOUjmFRPWgoeKHaxBg/view?usp=sharing">
   <img src="https://github.com/vinceliuice/WhiteSur-gtk-theme/blob/pictures/pictures/download-button.svg"/>
 </a> </p>
 
