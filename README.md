@@ -1,6 +1,8 @@
 # <p align="center">MC-Modpacks</p>
 
 <p align="center"><i>My minecraft modpacks that look good and perform good.</i></p>
+
+<p align="center"><img src="https://files.catbox.moe/vdeo6n.png" width=200></p>
 <br>
 
 ## <p align="center"><ins>Modpacks:</ins></p>
