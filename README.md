@@ -8,7 +8,6 @@
 
 ### <p align="center"><small><i>Neapolitan</i></small></p>
 <p align="center">A modpack with high quality visuals, performance, animations, new content, and much more.</p>
-<br>
 
 <p align="center"><img src="https://files.catbox.moe/as3ngw.png"></p>
 
